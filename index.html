@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Second Story — Furniture with a life before you</title>
+    <meta name="description" content="A rough draft for a neighbor-to-neighbor furniture exchange." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar shell">
+      <a class="wordmark" href="#top" aria-label="Second Story home"><span>2</span>nd story</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#browse">Browse</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#journal">Journal</a>
+      </nav>
+      <button class="outline-button" data-scroll-to="sell">List a piece</button>
+    </header>
+
+    <main id="top">
+      <section class="hero shell">
+        <div class="hero-copy">
+          <p class="eyebrow">A furniture exchange for real life</p>
+          <h1>Good pieces<br /><em>deserve a second story.</em></h1>
+          <p class="hero-text">Find well-loved furniture nearby, pass on what no longer fits, and keep great things moving.</p>
+          <div class="hero-actions">
+            <button class="primary-button" data-scroll-to="browse">Explore the exchange <span>↘</span></button>
+            <button class="text-button" data-scroll-to="sell">I have something to share <span>↗</span></button>
+          </div>
+          <div class="hero-note"><span class="pulse-dot"></span> 284 pieces finding new homes this week</div>
+        </div>
+        <div class="hero-art">
+          <div class="art-card art-card-main">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1200&q=85" alt="Warm-toned mid-century sofa in a bright room" />
+            <div class="photo-label"><span>01</span><span>Toronto · 4 km away</span></div>
+          </div>
+          <div class="art-card art-card-small">
+            <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=700&q=85" alt="Wooden chair by a sunny window" />
+            <span>new here</span>
+          </div>
+          <div class="scribble">made to<br />be lived in <span>✳</span></div>
+        </div>
+      </section>
+
+      <section class="browse-section shell" id="browse">
+        <div class="section-heading">
+          <div><p class="eyebrow">The exchange</p><h2>Pieces with <em>potential.</em></h2></div>
+          <button class="filter-button" id="filterButton">Filter <span>⌄</span></button>
+        </div>
+        <div class="category-row" aria-label="Furniture categories">
+          <button class="category active" data-category="all">Everything</button>
+          <button class="category" data-category="seating">Seating</button>
+          <button class="category" data-category="tables">Tables</button>
+          <button class="category" data-category="storage">Storage</button>
+          <button class="category" data-category="lighting">Lighting</button>
+        </div>
+        <div class="listing-grid" id="listingGrid">
+          <article class="listing-card" data-category="seating"><div class="listing-image"><img src="https://images.unsplash.com/photo-1550254478-ead40cc54513?auto=format&fit=crop&w=900&q=85" alt="Cream boucle lounge chair" /><span class="tag">just listed</span><button class="save-button" aria-label="Save lounge chair">♡</button></div><div class="listing-meta"><div><h3>Cloud lounge chair</h3><p>West End · 2 km</p></div><strong>$180</strong></div></article>
+          <article class="listing-card" data-category="tables"><div class="listing-image"><img src="https://images.unsplash.com/photo-1532372320572-cda25653a26d?auto=format&fit=crop&w=900&q=85" alt="Round wooden dining table" /><button class="save-button" aria-label="Save dining table">♡</button></div><div class="listing-meta"><div><h3>Round oak table</h3><p>Leslieville · 5 km</p></div><strong>$320</strong></div></article>
+          <article class="listing-card" data-category="storage"><div class="listing-image"><img src="https://images.unsplash.com/photo-1594620302200-9a762244a156?auto=format&fit=crop&w=900&q=85" alt="Vintage wooden dresser" /><span class="tag">good bones</span><button class="save-button" aria-label="Save dresser">♡</button></div><div class="listing-meta"><div><h3>Teak six-drawer</h3><p>Roncesvalles · 7 km</p></div><strong>$450</strong></div></article>
+          <article class="listing-card" data-category="lighting"><div class="listing-image"><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85" alt="Sculptural table lamp" /><button class="save-button" aria-label="Save table lamp">♡</button></div><div class="listing-meta"><div><h3>Paper lantern lamp</h3><p>Parkdale · 3 km</p></div><strong>$65</strong></div></article>
+        </div>
+        <button class="load-more" id="loadMore">See all pieces <span>↗</span></button>
+      </section>
+
+      <section class="how-section" id="how-it-works">
+        <div class="shell how-inner"><div><p class="eyebrow">A softer way to shop</p><h2>Pass it on.<br /><em>Keep it local.</em></h2></div><div class="steps"><div class="step"><span>01</span><h3>Find your next piece</h3><p>Browse nearby finds from people who care about what they’re passing along.</p></div><div class="step"><span>02</span><h3>Make a good exchange</h3><p>Message, ask questions, and arrange a pickup that works for both of you.</p></div><div class="step"><span>03</span><h3>Give it a new chapter</h3><p>Bring it home, make it yours, and keep the story going.</p></div></div></div>
+      </section>
+
+      <section class="sell-section shell" id="sell"><div class="sell-card"><div><p class="eyebrow">Your turn</p><h2>Have a piece<br />with <em>history?</em></h2><p>List it in a few minutes. Someone nearby might be looking for exactly what you have.</p><button class="primary-button">Start a listing <span>↗</span></button></div><div class="sell-illustration"><div class="sun"></div><div class="plant">✳</div><div class="chair-shape"></div><div class="floor-line"></div><span>every piece<br />has somewhere<br />to go</span></div></div></section>
+
+      <section class="journal-section shell" id="journal"><div class="section-heading"><div><p class="eyebrow">From the journal</p><h2>Notes on <em>living well.</em></h2></div><a class="text-button" href="#journal">Read the journal <span>↗</span></a></div><div class="journal-grid"><article><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85" alt="Layered living room interior" /><p class="eyebrow">Small spaces</p><h3>How to make a room feel like you</h3></article><article><img src="https://images.unsplash.com/photo-1533090481720-856c6e3c1d4b?auto=format&fit=crop&w=900&q=85" alt="Ceramic vase on a wooden table" /><p class="eyebrow">Good objects</p><h3>The case for buying less, better</h3></article><article><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=85" alt="Softly lit bedroom" /><p class="eyebrow">Room to grow</p><h3>Making peace with the almost-perfect piece</h3></article></div></section>
+    </main>
+
+    <footer class="footer"><div class="shell footer-inner"><a class="wordmark" href="#top"><span>2</span>nd story</a><p>Furniture finds, passed forward.</p><div class="footer-links"><a href="#browse">Browse</a><a href="#sell">List a piece</a><a href="#journal">Journal</a></div></div></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
